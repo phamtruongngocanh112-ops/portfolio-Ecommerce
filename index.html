@@ -63,18 +63,6 @@
       background-color: #ef4d23;
       color: #ffffff;
     }
-    .filter-btn {
-      transition: all 0.2s ease;
-    }
-    .filter-btn.active {
-      background-color: #ef4d23;
-      color: #ffffff;
-      border-color: #ef4d23;
-      box-shadow: 0 4px 12px -2px rgba(239, 77, 35, 0.3);
-    }
-    .track-hidden {
-      display: none !important;
-    }
   </style>
 </head>
 <body class="antialiased selection:bg-brand-orange selection:text-white p-2.5 sm:p-4">
@@ -113,12 +101,12 @@
           <nav class="hidden md:flex items-center gap-2.5 lg:gap-4 text-xs lg:text-[13px] text-neutral-600 font-medium whitespace-nowrap overflow-hidden">
             <a href="#about" class="hover:text-black transition-colors whitespace-nowrap">Về tôi</a>
             <a href="#journey" class="hover:text-black transition-colors whitespace-nowrap">Hành trình</a>
-            <a href="#tiktok-section" data-nav-target="tiktok-section" class="hover:text-black transition-colors whitespace-nowrap">TikTok 1.1M+</a>
-            <a href="#mda-reach" data-nav-target="mda-reach" class="hover:text-black transition-colors whitespace-nowrap">Bài viết FB</a>
-            <a href="#media-creatives" data-nav-target="media-creatives" class="hover:text-black transition-colors whitespace-nowrap">Carousels</a>
-            <a href="#ai-videos" data-nav-target="ai-videos" class="hover:text-black transition-colors whitespace-nowrap">Video AI</a>
+            <a href="#tiktok-section" class="hover:text-black transition-colors whitespace-nowrap">TikTok 1.1M+</a>
+            <a href="#mda-reach" class="hover:text-black transition-colors whitespace-nowrap">Bài viết FB</a>
+            <a href="#media-creatives" class="hover:text-black transition-colors whitespace-nowrap">Carousels</a>
+            <a href="#ai-videos" class="hover:text-black transition-colors whitespace-nowrap">Video AI</a>
             <a href="#tools" class="hover:text-black transition-colors whitespace-nowrap">Công cụ</a>
-            <a href="#bi-dashboard" data-nav-target="bi-dashboard" class="hover:text-black transition-colors whitespace-nowrap">Báo cáo BI</a>
+            <a href="#bi-dashboard" class="hover:text-black transition-colors whitespace-nowrap">Báo cáo BI</a>
           </nav>
 
           <a href="#contact" class="bg-brand-orange text-white rounded-full px-3.5 py-1.5 text-xs sm:text-[13px] font-medium flex items-center gap-1.5 hover:bg-[#d94119] transition shrink-0 whitespace-nowrap">
@@ -143,9 +131,10 @@
           E-commerce Marketing <span class="text-neutral-400 font-light">|</span> <span class="serif-italic text-brand-orange text-xl sm:text-3xl">Social Commerce & Performance</span>
         </div>
 
+
         <div class="mt-6 sm:mt-7 flex flex-wrap items-center justify-center gap-3">
-          <a href="#projects-filter" class="inline-flex items-center gap-2 bg-brand-dark text-white rounded-full px-6 py-2.5 text-xs sm:text-sm font-medium hover:bg-neutral-800 transition shadow-sm">
-            Xem dự án theo hướng
+          <a href="#journey" class="inline-flex items-center gap-2 bg-brand-dark text-white rounded-full px-6 py-2.5 text-xs sm:text-sm font-medium hover:bg-neutral-800 transition shadow-sm">
+            Xem hành trình nghề nghiệp
             <span class="w-5 h-5 rounded-full bg-white/15 flex items-center justify-center text-xs">&darr;</span>
           </a>
           <a href="https://www.linkedin.com/in/ng%E1%BB%8Dc-anh-006553254/" target="_blank" class="inline-flex items-center gap-2 bg-white text-neutral-800 border border-[#dedcd5] rounded-full px-5 py-2.5 text-xs sm:text-sm font-medium hover:bg-neutral-50 transition shadow-2xs">
@@ -383,42 +372,8 @@
       </div>
     </section>
 
-    <!-- ==================== THANH LỌC DỰ ÁN THEO HƯỚNG (#marketing / #ecom) ==================== -->
-    <section id="projects-filter" class="scroll-mt-6">
-      <div class="metric-card rounded-3xl px-5 py-4 sm:px-8 sm:py-5 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <div class="text-center sm:text-left">
-          <span class="text-[11px] font-bold text-brand-orange tracking-widest uppercase">Dự án thực tế</span>
-          <h2 class="text-lg sm:text-xl font-extrabold text-neutral-900">Chọn góc nhìn phù hợp vị trí ứng tuyển</h2>
-        </div>
-
-        <div class="flex flex-wrap items-center justify-center gap-2">
-          <button
-            type="button"
-            data-filter="all"
-            class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-[#dedcd5] bg-white text-neutral-700 hover:border-brand-orange cursor-pointer"
-          >
-            Tất cả dự án
-          </button>
-          <button
-            type="button"
-            data-filter="marketing"
-            class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-[#dedcd5] bg-white text-neutral-700 hover:border-brand-orange cursor-pointer"
-          >
-            Marketing & Content
-          </button>
-          <button
-            type="button"
-            data-filter="ecom"
-            class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-[#dedcd5] bg-white text-neutral-700 hover:border-brand-orange cursor-pointer"
-          >
-            E-commerce & Livestream
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. CASE STUDY 1: TIKTOK 1.1M+ VIEWS (HIỂN THỊ Ở CẢ 2 HƯỚNG) -->
-    <section id="tiktok-section" data-track="both" class="metric-card rounded-3xl p-6 sm:p-10 scroll-mt-6">
+    <!-- 3. CASE STUDY 1: TIKTOK 1.1M+ VIEWS -->
+    <section id="tiktok-section" class="metric-card rounded-3xl p-6 sm:p-10">
       <div class="flex flex-wrap items-center justify-between gap-4 mb-4">
         <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#f5f4f0] text-xs font-semibold text-neutral-800 border border-[#e5e3db]">
           Case Study 01 • Bụi Media (11/2025 – 02/2026)
@@ -486,8 +441,8 @@
       </div>
     </section>
 
-    <!-- 4. DỰ ÁN 02: REACH FACEBOOK FANPAGE MDA (MARKETING) -->
-    <section id="mda-reach" data-track="marketing" class="metric-card rounded-3xl p-6 sm:p-10 scroll-mt-6">
+    <!-- 4. DỰ ÁN 02: REACH FACEBOOK FANPAGE MDA -->
+    <section id="mda-reach" class="metric-card rounded-3xl p-6 sm:p-10">
       <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
         <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#f5f4f0] text-xs font-semibold text-neutral-800 border border-[#e5e3db]">
           Dự án 02 • Mastering Data Analytics (01/2026 – 07/2026)
@@ -556,8 +511,8 @@
       </div>
     </section>
 
-    <!-- 5. CAROUSELS & THIẾT KẾ ĐỒ HỌA (MARKETING) -->
-    <section id="media-creatives" data-track="marketing" class="space-y-8 sm:space-y-12 scroll-mt-6">
+    <!-- 5. CAROUSELS & THIẾT KẾ ĐỒ HỌA -->
+    <section id="media-creatives" class="space-y-8 sm:space-y-12">
       <div>
         <span class="text-xs font-bold text-brand-orange tracking-widest uppercase">CONTENT DESIGN & DISTRIBUTION</span>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-neutral-900 mt-1">Carousels & Thiết Kế Đồ Họa</h2>
@@ -770,8 +725,8 @@
       </div>
     </section>
 
-    <!-- 6. VIDEO 100% SẢN XUẤT BẰNG AI (HIỂN THỊ Ở CẢ 2 HƯỚNG) -->
-    <section id="ai-videos" data-track="both" class="metric-card rounded-3xl p-6 sm:p-10 scroll-mt-6">
+    <!-- 6. VIDEO 100% SẢN XUẤT BẰNG AI -->
+    <section id="ai-videos" class="metric-card rounded-3xl p-6 sm:p-10">
       <div class="mb-8">
         <span class="text-xs font-bold text-brand-orange tracking-widest uppercase">Short-form Video Production with AI</span>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-neutral-900 mt-1">Video Ngắn Ứng Dụng Công Nghệ AI</h2>
@@ -832,8 +787,8 @@
       </div>
     </section>
 
-    <!-- 7. LIVE DASHBOARD LOOKER STUDIO (E-COMMERCE & PERFORMANCE) -->
-    <section id="bi-dashboard" data-track="ecom" class="metric-card rounded-3xl p-6 sm:p-10 scroll-mt-6">
+    <!-- 7. LIVE DASHBOARD LOOKER STUDIO -->
+    <section id="bi-dashboard" class="metric-card rounded-3xl p-6 sm:p-10">
       <div class="flex flex-wrap items-center justify-between gap-4 mb-4">
         <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#f5f4f0] text-xs font-semibold text-neutral-800 border border-[#e5e3db]">
           Dự án BI • Performance Marketing
@@ -965,7 +920,7 @@
 
   </main>
 
-  <!-- JAVASCRIPT: SLIDER, FALLBACK ẢNH & LỌC DỰ ÁN THEO HASH (#marketing / #ecom) -->
+  <!-- JAVASCRIPT ĐIỀU KHIỂN THANH TRƯỢT CAROUSEL & BANNER VÀ TỰ ĐỘNG THỬ TẢI ẢNH -->
   <script>
     function scrollTrack(id, amount) {
       const track = document.getElementById(id);
@@ -991,62 +946,6 @@
         img.dataset.failed = 'true';
       }
     }
-
-    // ---- BỘ LỌC DỰ ÁN & NHẬN DIỆN ANCHOR LINK (#marketing / #ecom) ----
-    (function () {
-      const filterButtons = document.querySelectorAll('.filter-btn');
-      const projectSections = document.querySelectorAll('[data-track]');
-      const filterBar = document.getElementById('projects-filter');
-
-      function applyFilter(filter, updateHash = false) {
-        filterButtons.forEach((btn) => {
-          btn.classList.toggle('active', btn.dataset.filter === filter);
-        });
-
-        projectSections.forEach((section) => {
-          const track = section.dataset.track;
-          const shouldShow = filter === 'all' || track === 'both' || track === filter;
-          section.classList.toggle('track-hidden', !shouldShow);
-        });
-
-        if (updateHash && window.history && window.history.replaceState) {
-          const newHash = filter === 'all' ? window.location.pathname + window.location.search : '#' + filter;
-          window.history.replaceState(null, '', newHash);
-        }
-      }
-
-      function handleHash(scrollToFilter = false) {
-        const hash = window.location.hash.replace('#', '').toLowerCase();
-        if (hash === 'marketing' || hash === 'ecom') {
-          applyFilter(hash, false);
-          if (scrollToFilter && filterBar) {
-            setTimeout(() => {
-              filterBar.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            }, 80);
-          }
-        }
-      }
-
-      filterButtons.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          applyFilter(btn.dataset.filter, true);
-        });
-      });
-
-      // Nếu bấm link trên navbar tới 1 section đang bị lọc ẩn, tự mở lại "Tất cả"
-      document.querySelectorAll('[data-nav-target]').forEach((link) => {
-        link.addEventListener('click', () => {
-          const targetId = link.getAttribute('data-nav-target');
-          const targetEl = document.getElementById(targetId);
-          if (targetEl && targetEl.classList.contains('track-hidden')) {
-            applyFilter('all', false);
-          }
-        });
-      });
-
-      window.addEventListener('DOMContentLoaded', () => handleHash(true));
-      window.addEventListener('hashchange', () => handleHash(true));
-    })();
   </script>
 
 </body>
